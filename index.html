@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="outer">
+      <div class="main">
+        <input type="text" id="result" placeholder="0"  readonly/>
+        <button onclick="clearall()">AC</button>
+       <button onclick="sqr()">x²</button>
+        <button onclick="appendval('%')">%</button>
+        <button onclick="appendval('/')">/</button>
+        <button onclick="appendval('7')">7</button>
+        <button onclick="appendval('8')">8</button>
+        <button onclick="appendval('9')">9</button>
+        <button onclick="appendval('*')">x</button>
+        <button onclick="appendval('4')">4</button>
+        <button onclick="appendval('5')">5</button>
+        <button onclick="appendval('6')">6</button>
+        <button onclick="appendval('-')">-</button>
+        <button onclick="appendval('1')">1</button>
+        <button onclick="appendval('2')">2</button>
+        <button onclick="appendval('3')">3</button>
+        <button onclick="appendval('+')">+</button>
+        <button onclick="appendval('0')">0</button>
+        <button onclick="appendval('.')">.</button>
+        <button onclick="remlast()"><i class="fa-solid fa-circle-xmark"></i></button>
+        <button onclick="total()">=</button>
+      </div>
+    </div>
+
+    <script src="script.js">
+    </script>
+  </body>
+</html>
